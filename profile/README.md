@@ -14,6 +14,9 @@ is described by an adapter, and anyone can write one.
 
 | I want to | Go to |
 | --- | --- |
+| See what it is | [bespok3d.app](https://bespok3d.app/) |
+| Read how to use it | [Docs](https://bespok3d.app/docs/) |
+| See what is new | [Release announcements](https://bespok3d.app/docs/releases/) |
 | Use it | [Bespok3d-desktop releases](https://github.com/Bespok3d/Bespok3d-desktop/releases): macOS, Windows and Linux builds |
 | See what plugins exist | Open the app's store, or browse the [repositories](https://github.com/orgs/Bespok3d/repositories) |
 | Report a problem with the app | [Bespok3d-desktop issues](https://github.com/Bespok3d/Bespok3d-desktop/issues) |
