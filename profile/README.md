@@ -105,8 +105,8 @@ Add a second secret, `CONTRIBUTOR_TOKEN`: a token from your own GitHub account t
 ### 4. Build and check the `.b3` on your machine
 
 ```sh
-npm install github:Bespok3d/b3-builder           # not on npm yet
-npx b3-builder build --unit plugin --source . --out dist --atom-repo <you>/<your-repo> --sign <fingerprint>
+npm install -g @bespok3d/builder
+b3-builder build --unit plugin --source . --out dist --atom-repo <you>/<your-repo> --sign <fingerprint>
 unzip -p dist/<name>-<version>.b3 manifest.json | jq -r .publisher   # must print your fingerprint
 ```
 
