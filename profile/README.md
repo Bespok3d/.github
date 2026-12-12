@@ -21,6 +21,7 @@ is described by an adapter, and anyone can write one.
 | See what plugins exist | Open the app's store, or browse the [repositories](https://github.com/orgs/Bespok3d/repositories) |
 | Report a problem with the app | [Bespok3d-desktop issues](https://github.com/Bespok3d/Bespok3d-desktop/issues) |
 | Report a problem with a plugin | That plugin's own repository |
+| Talk, ask, get help | [Bespok3d Discord](https://discord.gg/ErHMzNCHrE): Botspok3d there knows all the docs, answers questions, helps sort issues and reports bugs |
 | Ask something | [Discussions](https://github.com/Bespok3d/Bespok3d-desktop/discussions) |
 
 ## This is a beta
