@@ -18,6 +18,7 @@ is described by an adapter, and anyone can write one.
 | Read how to use it | [Docs](https://bespok3d.app/docs/) |
 | See what is new | [Release announcements](https://bespok3d.app/docs/releases/) |
 | Use it | [Bespok3d-desktop releases](https://github.com/Bespok3d/Bespok3d-desktop/releases): macOS, Windows and Linux builds |
+| Try plugins that need the next Bespok3d | [Bespok3d Staging](https://github.com/Bespok3d/Bespok3d-desktop/releases): the Staging app reads the Live and Staging lists |
 | See what plugins exist | Open the app's store, or browse the [repositories](https://github.com/orgs/Bespok3d/repositories) |
 | Report a problem with the app | [Bespok3d-desktop issues](https://github.com/Bespok3d/Bespok3d-desktop/issues) |
 | Report a problem with a plugin | That plugin's own repository |
@@ -31,6 +32,10 @@ daemon, the registry, packaging and signing are all in place. We opened as a bet
 not because something is missing. Conventions may still be refined while real printers and real
 users tell us things our own bench cannot. Where a change breaks something you already installed,
 migrating you is our job, not yours.
+
+## Live and Staging
+
+Bespok3d has two plugin lists, Live and Staging. Both carry all five release channels: LTS, Stable, RC, Testing and Experiment. The channel says how stable a plugin is. The list says what it needs to run. Live is for plugins that need only their author and their users, experiments included. Staging is for plugins that need something Bespok3d does not support on Live yet, such as running as root or patching a binary. They are built and checked on Staging and go to Live when the Staging release goes live.
 
 ## How the pieces fit
 
